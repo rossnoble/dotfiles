@@ -11,6 +11,11 @@
       "description": "JS/TS runtime"
     },
     {
+      "name": "dockutil",
+      "package": "dockutil",
+      "description": "Dock management"
+    },
+    {
       "name": "fzf",
       "package": "fzf",
       "description": "Fuzzy finder"
