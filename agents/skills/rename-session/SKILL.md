@@ -1,5 +1,5 @@
 ---
-name: "session-ticket-title"
+name: "rename-session"
 description: Renames the current agent session so its title starts with the issue/ticket key in brackets, like `[ABC-1234] This is the plain title`. Works in any agent app (OpenCode, Claude Code, Cursor, cloud sessions). Finds the ticket key from the user's message, the git branch, or the conversation. Use when asked to "prefix the session with the ticket", "add the ticket to the session title", "rename this session for ABC-1234", or "tag this session".
 metadata:
   author: rossnoble
